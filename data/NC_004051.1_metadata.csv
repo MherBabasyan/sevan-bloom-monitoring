@@ -1,0 +1,2 @@
+﻿accession_version,description,length_nt,database,record_url,fasta_url
+NC_004051.1,"Saccharomyces 20S RNA narnavirus, complete genome",2514,NCBI RefSeq,https://www.ncbi.nlm.nih.gov/nuccore/NC_004051.1,https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_004051.1&rettype=fasta&retmode=text

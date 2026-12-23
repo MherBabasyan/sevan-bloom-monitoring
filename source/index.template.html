@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="hy"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Սևան · Հարցրու տվյալներին</title>
+<style>
+@font-face{font-family:Armenian;src:url(data:font/ttf;base64,__FONT__) format("truetype");font-display:swap}
+:root{--ink:#193a3c;--muted:#526c69;--teal:#176860;--deep:#123e3d;--line:#d9e2da;--paper:#f6f7f1;--light:#e6f2ed;--warn:#914423;--white:#fff;--radius:14px}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font:15px/1.58 Armenian,system-ui,sans-serif;background:var(--paper)}h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,4vw,44px);line-height:1.2;letter-spacing:-.06em}h2{font-size:23px;letter-spacing:-.035em}h3{font-size:17px}.mast{background:var(--deep);color:#fff;border-bottom:5px solid #acccb2}.mastin,.navin,main{max-width:1190px;margin:auto;padding-left:clamp(16px,4vw,48px);padding-right:clamp(16px,4vw,48px)}.mastin{padding-top:30px;padding-bottom:28px}.wordmark{display:flex;align-items:center;gap:10px;margin-bottom:18px;color:#b4d6c8;font-size:14px;font-weight:700}.wave{width:46px;height:13px;background:repeating-linear-gradient(0deg,transparent 0 3px,#a5d3bd 3px 5px);border-radius:50%}.mast p{color:#c7dcd7;margin-top:8px}.navouter{background:#fff;border-bottom:1px solid var(--line)}.navin{display:flex;flex-wrap:wrap;gap:8px 24px}.navin button{background:transparent;border:0;border-radius:0;padding:13px 0;color:var(--muted);border-bottom:3px solid transparent}.navin button[aria-current=page]{color:var(--deep);border-color:var(--teal);font-weight:bold}
+main{padding-top:28px;padding-bottom:55px}.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin-bottom:17px}.space{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}.sub{color:var(--muted);font-size:14px}.split{display:grid;grid-template-columns:minmax(235px,.8fr) minmax(0,1.65fr);gap:17px}.split>.panel{align-self:start}.actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.toolbar{margin:0 0 18px}.list{margin:14px 0 0;list-style:none;padding:0}.list li+li{border-top:1px solid var(--line)}.list button{display:block;width:100%;text-align:left;border:0;border-left:3px solid transparent;border-radius:0;background:white;padding:10px;overflow-wrap:anywhere}.list button.active{background:var(--light);border-left-color:var(--teal)}.list button small{display:block;color:var(--muted)}
+button,.btn{font:inherit;font-size:14px;font-weight:600;color:var(--ink);border-radius:8px;border:1px solid #b7c9c2;background:#fff;padding:8px 13px;cursor:pointer}button:hover,.btn:hover{background:#edf5ef}.primary{color:white;background:var(--teal);border-color:var(--teal)}.primary:hover{background:#12574f;color:white}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #c57d3d;outline-offset:2px}button:disabled{opacity:.5;cursor:wait}input,select,textarea{font:inherit;width:100%;padding:8px 9px;border:1px solid #afc2bb;border-radius:7px;background:#fff;color:var(--ink)}label{display:block;font-size:14px;font-weight:600}label>*{margin-top:4px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 17px}.wide{grid-column:1/-1}.detailgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px;margin:22px 0}.detailgrid div{border-bottom:1px solid var(--line);padding-bottom:7px}.detailgrid dt{color:var(--muted);font-size:13px}.detailgrid dd{margin:3px 0 0;font-weight:600;overflow-wrap:anywhere}.pill{display:inline-block;padding:2px 8px;border-radius:6px;background:var(--light);color:var(--teal);font-size:12px}.scroll{overflow-x:auto}.mono,code{font-family:ui-monospace,monospace;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:9px 8px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:12px;color:var(--muted)}.note{background:var(--light);border-left:3px solid #50917b;border-radius:5px;padding:10px 13px;margin:15px 0 0;font-size:14px}.global{margin-top:0;margin-bottom:15px;overflow-wrap:anywhere}.error{background:#fff1e9;border-color:#b7744f;color:#713813}.formpanel{max-width:840px}.formpanel .actions{margin-top:16px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:11px;margin:15px 0 20px}.metric{padding:14px;border:1px solid var(--line);border-radius:9px}.metric span{display:block;font-size:13px;color:var(--muted)}.metric strong{display:block;font-size:26px;color:var(--teal)}.bars{display:grid;gap:8px;margin:14px 0}.barrow{display:grid;grid-template-columns:100px 1fr 67px;gap:10px;align-items:center;font-size:14px}.track{height:13px;background:#e6ede6;border-radius:8px;overflow:hidden}.fill{height:100%;background:#448776;border-radius:8px}.barrow b{text-align:right}.selectrow{display:flex;gap:14px;flex-wrap:wrap;margin:14px 0}.selectrow select{min-width:112px}.kicker{font:13px ui-monospace,monospace;color:var(--teal);overflow-wrap:anywhere}.mb{margin-bottom:12px}.mt{margin-top:14px}.page[hidden],[hidden]{display:none!important}a{color:var(--teal)}.status{min-height:0}details{margin-top:12px}summary{cursor:pointer;font-weight:600}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}.sample-title{overflow-wrap:anywhere}.guide ol{padding-inline-start:24px}.guide li{margin:7px 0}
+@media(max-width:760px){.split,.grid{grid-template-columns:1fr}.cards{gap:6px}.metric{padding:9px}.metric strong{font-size:21px}.panel{padding:15px}.navin{gap:0 13px}.navin button{font-size:13px}.barrow{grid-template-columns:80px 1fr 55px}.mastin{padding-top:19px;padding-bottom:20px}.wordmark{margin-bottom:12px}.detailgrid{gap:10px}}
+@media print{.mastin{padding:12px;color:#111}.mast p,.wordmark,.navouter,.toolbar,.listpanel,.actions,.formpanel,.global,.selectrow{display:none!important}.split{display:block}.panel{break-inside:avoid}.mast{background:white}.page[hidden]{display:none!important}body{background:white}}
+.askpane textarea{resize:vertical;margin-top:6px;font:inherit;line-height:1.6}.askpane{border-top:4px solid var(--teal)}.askanswer{border-left:5px solid #7ca48d}.askanswer p{white-space:pre-line}#askChips button{font-weight:500;background:var(--paper)}#askChips button:hover{background:var(--light)}
+</style></head><body>
+<header class="mast"><div class="mastin"><div class="wordmark"><span class="wave" aria-hidden="true"></span>Սևան · Լաբորատոր գրանցամատյան</div><h1 id="pageTitle">Հարցրու Սևանի տվյալներին</h1><p id="pageIntro">Նմուշի քարտ, սեզոնային չափումներ և ծաղկման ռիսկի գնահատում։</p></div></header>
+<nav class="navouter" aria-label="Բաժիններ"><div class="navin"><button data-view="ask" aria-current="page">Հարց ու պատասխան</button><button data-view="registry">Նմուշներ</button><button data-view="references">Տեղեկատու գրադարաններ</button><button data-view="labResults">Ջրի նմուշի արդյունքներ</button><button data-view="monitor">Լճի մոնիթորինգ</button><button data-view="test">Եռօրյա կանխատեսում</button><button data-view="guide">Ծրագրի մասին</button></div></nav>
+<main><div id="global" role="status" aria-live="polite" hidden></div>
+__ASK_PANEL__
+<section id="registry" class="page" hidden>
+<div class="space toolbar"><h2>Գրանցված նմուշներ</h2><div class="actions"><button id="addSample" class="primary">＋ Ավելացնել նմուշ</button><button type="button" data-show-reference>Ցուցադրել տեղեկատուն</button><button id="exportDB">Արտահանել պահուստային պատճեն</button><button id="restore">Վերականգնել պատճենից</button><input type="file" id="restoreFile" accept=".json,application/json" hidden></div></div>
+<section class="panel formpanel" id="formPanel" hidden><h2 id="formTitle">Նոր նմուշ</h2>
+<form id="sampleForm" class="mt"><div class="grid">
+<label>Նմուշի համար *<input id="sampleId" required placeholder="Օր․՝ SEV-001"></label>
+<label>Գրառման տեսակ<select id="kind"><option value="sample">Թիմի նմուշ</option><option value="reference">Հրապարակված տեղեկատու</option></select></label>
+<label>Նյութ<select id="material"><option>Անհայտ</option><option>Մեկուսացված վիրուս</option><option>Ցիանոբակտերիա</option><option>Ջրի խառը նմուշ</option><option>Այլ</option></select></label>
+<label>Նմուշառման օր<input type="date" id="sdate"></label>
+<label>Նմուշառման վայր<input id="site" placeholder="Եթե հայտնի է"></label>
+<label>Տվյալի աղբյուր<input id="source" placeholder="Լաբորատորիա կամ շտեմարան"></label>
+<label>Փաստագրված հյուրընկալող<input id="host" placeholder="Դատարկ՝ եթե անհայտ է"></label>
+<label>Հաստատող արձանագրություն կամ հրապարակում<input id="evidence" placeholder="Համար կամ աղբյուրի հղում"></label>
+<label class="wide" id="fileLabel">Նուկլեոտիդային FASTA ֆայլ *<input id="sequenceFile" type="file" accept=".fa,.fasta,.fna,.fas,.ffn,.txt"><small class="sub">Ընդունվում է մեկ կամ մի քանի հաջորդականությամբ FASTA։</small></label>
+</div><p class="note error" id="formError" role="alert" hidden></p><div class="actions"><button class="primary" type="submit" id="saveSample">Պահպանել նմուշը</button><button type="button" id="cancelForm">Չեղարկել</button></div></form></section>
+<div class="split"><aside class="panel listpanel"><label>Որոնել նմուշ<input type="search" id="search" placeholder="Համար, անվանում կամ վայր"></label><ul class="list" id="sampleList"></ul></aside><article class="panel" id="detail" aria-live="polite" tabindex="-1"></article></div>
+</section>
+<section id="references" class="page" hidden>
+<article class="panel">
+<h2>Ցիանոբակտերիաների գրադարան</h2>
+<ul>
+<li><i>Microcystis aeruginosa</i> NIES-298 · <code>CP184724.1</code> · քրոմոսոմ <button type="button" data-show-reference>Բացել քարտը</button></li>
+<li><i>Dolichospermum</i> sp. UHCC 0260 · <code>MTJ35818.1</code> · տրանսալդոլազ</li>
+<li><i>Planktothrix agardhii</i></li>
+</ul>
+</article>
+<article class="panel">
+<h2>Վիրուսների գրադարան</h2>
+<ul>
+<li>Planktothrix phage PaV-LD · <code>NC_016564.1</code> · <a href="https://pubmed.ncbi.nlm.nih.gov/22031930/">Հրապարակում (PubMed)</a></li>
+<li>Dolichospermum phage Dfl-JY14 · <code>PP438407.1</code> · համարը՝ տրամադրված FASTA-ի վերնագրից</li>
+<li>Microcystis phage Ma-LMM01 · <code>NC_008562.1</code> · <a href="https://pubmed.ncbi.nlm.nih.gov/18065537/">Հրապարակում (PubMed)</a></li>
+</ul>
+</article>
+</section>
+<section id="labResults" class="page" hidden>
+<article class="panel">
+<form id="labForm">
+<label>Մեկ նմուշի լաբորատոր CSV ֆայլ<input id="labFile" type="file" accept=".csv,text/csv" aria-describedby="labFormat" required></label>
+<p class="sub" id="labFormat">Պահպանիր UTF-8 CSV ձևաչափով՝ <code>taxon</code> և <code>status</code> սյունակներով։</p>
+<div class="actions mt"><button class="primary" id="labImport" type="submit">Ցույց տալ արդյունքները</button><button id="labDemo" type="button">Փորձել օրինակով</button></div>
+</form>
+<p class="note error" id="labError" role="alert" hidden></p>
+<div class="mt" id="labReport" aria-live="polite" hidden>
+<h2>Նմուշի արդյունքները</h2>
+<p class="sub sample-title" id="labSource"></p>
+<div class="scroll" id="labTable"></div>
+</div>
+<p class="sub mt" id="labReference">Տեղեկատու գրառում՝ Microcystis phage Ma-LMM01</p>
+<details><summary>CSV-ի օրինակ</summary><pre id="labExample">taxon,status
+Microcystis aeruginosa,inconclusive
+Dolichospermum sp. UHCC 0260,not_detected
+Planktothrix agardhii,detected</pre>
+<p class="sub">Յուրաքանչյուր թիրախի համար գրիր առավելագույնը մեկ տող՝ լաբորատորիայի նշած անվանմամբ։ Կարգավիճակի արժեքներն են <code>detected</code>, <code>not_detected</code> և <code>inconclusive</code>։ Բացակայող տողի փոխարեն կերևա «Տվյալ չկա»։</p></details>
+</article>
+</section>
+<section id="monitor" class="page" hidden><article class="panel"><div class="space"><h2>Մայիս–օգոստոս · ըստ տեղամասի</h2><span class="pill">Տվյալներ՝ տրամադրված CSV-ից</span></div>
+<div class="selectrow"><label>Տարի<select id="year"></select></label><label>Տեղամաս<select id="zone"><option value="all">Բոլոր 20 տեղամասերը</option></select></label></div><div class="cards" id="summary"></div>
+<h3>Բարձր ռիսկի պիտակով տեղամաս-օրերի բաժին</h3><div class="bars" id="bars"></div><div class="scroll" id="months"></div><details><summary>Մանրէային համայնքի հարաբերական կազմը</summary><div class="scroll" id="composition"></div><p class="sub mt">Արժեքները ընտրված ամիսների տողերի միջին տոկոսներն են։ «Other»-ը աղբյուրի առանձին խումբն է։</p></details>
+<p class="note">«Բարձր» պիտակը այս CSV-ում ճշգրիտ համընկնում է կենսազանգվածի ≥ 5 մգ/լ շեմին։ Այն տվյալների ներքին սահմանումն է։ Դաշտային չափումների ծագման փաստաթղթերը կցված չեն։</p></article></section>
+<section id="test" class="page" hidden><article class="panel"><h2>Երեք օր անց շեմից վե՞ր կլինի</h2><p class="sub">Արխիվային փորձարկում այն տեղամաս-օրերի վրա, երբ սկզբնական վիճակը շեմից ցածր էր։</p>
+<div class="selectrow"><label>Փորձարկման տարի<select id="testYear"><option>2025</option><option>2026</option></select></label><label>Ահազանգի շեմ<select id="threshold"><option value="0.5">0,50</option><option value="0.12">0,12</option></select></label></div>
+<div class="scroll" id="modelTable"></div><p class="note" id="testNote"></p>
+<details><summary>Ինչպես է արվել փորձարկումը</summary><p class="mt">Ուսուցման տարիները՝ 2018–2023։ 0,12 շեմն ընտրվել է 2024-ի տվյալներով։ Երկու մոդելներն էլ օգտագործում են ջրի և եղանակի ցուցանիշները, օրացույցը, տեղամասը, օրվա կենսազանգվածը և արբանյակային ինդեքսները։ Երկրորդ մոդելում ավելացվել է մանրէային կազմը։ Թիրախը նույն տեղամասի վիճակն է ուղիղ երեք օր անց։ Արդյունքները հաշվում են տեղամաս-օրեր․ հարևան օրերը կարող են վերաբերել նույն ծաղկմանը։</p></details></article></section>
+<section id="guide" class="page guide" hidden><article class="panel"><h2>Ինչ ցույց տալ թիմին</h2><ol><li>«Նմուշներ» բաժնում բացիր <i>Microcystis aeruginosa</i> NIES-298-ի ցուցադրական քարտը և տես դրա տեղեկատու համարը։</li><li>Ընտրիր «Ավելացնել նմուշ», կցիր թիմի հավաքված FASTA-ն և գրիր նմուշի համարը։ Միայն տեղանքը բացահայտող անկախ գրառումը կապում է նմուշը Սևանի հետ։</li><li>Եթե կա փաստագրված հյուրընկալող, մուտքագրիր եզրակացությունն ու հղումը։ Անհայտ նմուշի քարտում արդյունքը մնում է «Անհայտ»։</li><li>Համեմատիր 2025 և 2026 թվականների կանխատեսման արդյունքները։ Փոխիր ահազանգի շեմը՝ տեսնելու նաև կեղծ ահազանգերի քանակը։</li></ol>
+<h3 class="mt">Տեղեկատու հավաքածուի բովանդակությունը</h3><p>Փորձնական օրինակը խմորասնկի ՌՆԹ վիրուսի հրապարակված գենոմն է։ Թիմի ծրագրում դիտարկվող ցիանոբակտերիալ ցեղերն են <i>Microcystis, Dolichospermum, Planktothrix, Cylindrospermopsis</i>։ Թիմից ստացված տեղեկատու ֆայլերն ու դրանց ծագումը կարելի է մուտքագրել որպես առանձին գրառումներ։</p>
+<h3 class="mt">Պահպանում և փոխանցում</h3><p>Գրանցումները պահվում են տվյալ դիտարկիչում (IndexedDB)։ Թիմին փոխանցելու կամ սարքը փոխելու համար արտահանիր JSON պահուստային պատճեն։ Ներմուծումը կավելացնի բացակայող համարները։ Նույն համարով տարբեր տվյալները կպահանջեն հակասության լուծում։ Բնօրինակ FASTA-ն պահիր թիմի արխիվում։</p>
+</article><article class="panel"><h2>Փորձնական ծառայություն</h2><p>Նախնական շահառուները՝ ջրառի օպերատորներ, ձկնաբուծարաններ, համայնքային ու պետական կառույցներ, հանգստի գոտիների կառավարիչներ, բնակիչներ և հետազոտական լաբորատորիաներ։ Վճարովի ծառայության փորձնական առաջարկը պարբերական նմուշառում, ջրի չափումներ և տեղամասի հաշվետվություն է։</p><p class="mt"><b>Բյուջեի ենթադրություն՝ 3,96 մլն դրամ։</b> Չորս տեղամաս, 12 շաբաթ, 48 պլանային նմուշ, գործող գործընկեր լաբորատորիա։ Սա քննարկման հաշվարկ է։ Իրական գնառաջարկներն ու վճարելու պատրաստակամությունը դեռ պետք է հաստատել։</p><p class="note">Նմուշի քարտն արձանագրում է առկա ապացույցը։ Տվյալ փաթեթում չկա անկախ հաստատված մոդել, որը նոր վիրուսի հաջորդականությունից որոշում է հյուրընկալողը կամ տալիս է լճում կիրառման քանակ։</p></article></section>
+</main><script id="dataset" type="application/json">__DATA__</script><script>__APP__</script></body></html>

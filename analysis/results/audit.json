@@ -1,0 +1,21 @@
+{
+  "main_rows": 22140,
+  "main_columns": 38,
+  "second_rows": 25000,
+  "second_columns": 24,
+  "main_missing": 0,
+  "second_missing": 0,
+  "full_duplicates_main": 0,
+  "full_duplicates_second": 0,
+  "unique_sample_ids_second": 25000,
+  "sites": 20,
+  "days": 1107,
+  "second_zones": 12,
+  "common_zones": 12,
+  "second_only_months": [
+    "September"
+  ],
+  "cutoff_agreement": 22140,
+  "smallest_percent_total": 99.96999999999997,
+  "largest_percent_total": 100.03000000000002
+}

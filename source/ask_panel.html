@@ -1,0 +1,17 @@
+<section id="ask" class="page">
+<article class="panel askpane">
+<h2>Ի՞նչ ես ուզում իմանալ</h2>
+<p class="sub">Գրիր հայերեն կամ լատինատառ հայերեն հարց, տեղադրիր նուկլեոտիդային հաջորդականություն կամ ընտրիր օրինակ։</p>
+<div class="actions mt" id="askChips">
+<button type="button" data-q="Ի՞նչ գիտենք CP184724.1 գրառման մասին">Ցիանոբակտերիայի տեղեկատու</button>
+<button type="button" data-q="2025-ի հունիսին ի՞նչ բաժինն ուներ բարձր ռիսկ">Ծաղկման վիճակ</button>
+<button type="button" data-q="2025-ի հունիսին ո՞ր մանրէային խմբերն են գերակշռել">Ջրի նմուշների կազմ</button>
+<button type="button" data-q="Ռիսկ՝ 2025-06-15, ջերմաստիճան 20 °C, ֆոսֆոր 0.06 մգ/լ, կենսազանգված 4.2 մգ/լ">Նոր չափման կանխատեսում</button>
+<button type="button" data-q=">EXAMPLE_01&#10;ACGTTGCAACTGATCG">Փորձնական FASTA</button>
+</div>
+<form id="askForm" class="mt"><label for="askText">Հարց կամ հաջորդականություն</label>
+<textarea id="askText" rows="4" placeholder="Օրինակ՝ 2025-ի հունիսին ի՞նչ բաժինն ուներ բարձր ռիսկ։" required></textarea>
+<div class="actions mt"><button type="submit" class="primary" id="askGo">Ստանալ պատասխան</button><button type="button" id="askFileBtn">Ընտրել FASTA ֆայլ</button><input type="file" id="askFile" accept=".fa,.fna,.fasta,.fas,.txt" hidden></div></form></article>
+<article class="panel askanswer" id="askAnswer" aria-live="polite" hidden><span class="pill" id="answerType"></span><h2 class="mt" id="answerTitle"></h2><p class="mt" id="answerText"></p><div class="note" id="answerSource"></div></article>
+<details class="panel"><summary>Ինչպե՞ս են կազմվում պատասխանները</summary><p class="mt">Հարցի տեսակը որոշվում է հիմնաբառերով։ Նմուշի պատասխանը վերցվում է գրանցամատյանից։ Պատմական արդյունքը հաշվարկվում է CSV-ից։ Նոր չափման գնահատականը տալիս է Python-ով ուսուցանված լոգիստիկ ռեգրեսիան, որը կիրառում է ամսաթիվը, ջերմաստիճանը, ֆոսֆորն ու կենսազանգվածը։ Փորձարկման ժամանակ դիտվել է միայն մայիսի 1-ից օգոստոսի 28-ը ներառյալ։</p><div class="scroll mt" id="qaModelMetrics"></div><p class="sub mt">Սա նոր չափումների համար նախատեսված չորս մուտքով մոդելն է։ «Եռօրյա կանխատեսում» բաժնում համեմատվում են նախորդ վերլուծության ավելի մեծ քանակով մուտքեր օգտագործող մոդելները։</p></details>
+</section>

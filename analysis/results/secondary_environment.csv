@@ -1,0 +1,5 @@
+,water_temp_C,water_temp_C,water_temp_C,water_temp_C,phosphorus_mg_L,phosphorus_mg_L,phosphorus_mg_L,phosphorus_mg_L,nitrogen_mg_L,nitrogen_mg_L,nitrogen_mg_L,nitrogen_mg_L,pH,pH,pH,pH,turbidity_NTU,turbidity_NTU,turbidity_NTU,turbidity_NTU,wind_speed_ms,wind_speed_ms,wind_speed_ms,wind_speed_ms
+,min,median,max,nunique,min,median,max,nunique,min,median,max,nunique,min,median,max,nunique,min,median,max,nunique,min,median,max,nunique
+basin,,,,,,,,,,,,,,,,,,,,,,,,
+Big Sevan,9.0,21.36,29.96,1743,0.1117,0.1117,0.1117,1,0.695,0.695,0.695,1,7.85,8.8,9.7,177,3.83,3.83,3.83,1,2.48,2.48,2.48,1
+Small Sevan,9.0,20.48,29.66,1689,0.0967,0.0967,0.0967,1,0.602,0.602,0.602,1,7.78,8.74,9.7,173,2.73,2.73,2.73,1,2.48,2.48,2.48,1
